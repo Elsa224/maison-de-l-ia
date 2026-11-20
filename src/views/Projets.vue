@@ -462,7 +462,7 @@ const projects = ref<Project[]>([
   },
   {
     id: 2,
-    title: 'Kand\'IA Local — Traduction Baoulé',
+    title: 'Camp’IA Local — Traduction Baoulé',
     description:
       'Modèle de langage open source entraîné sur les langues maternelles ivoiriennes.',
     category: 'NLP',

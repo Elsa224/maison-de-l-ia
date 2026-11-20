@@ -433,7 +433,7 @@ const navLinks = [
       { name: 'Nos experts', href: '/mia/experts' },
     ],
   },
-  { name: 'Kand’IA local', href: '/kandia-local/kandia', hasDropdown: false },
+  { name: 'Camp’IA local', href: '/kandia-local/kandia', hasDropdown: false },
   { name: 'Projets', href: '/projets', hasDropdown: false },
   {
     name: 'Publications',

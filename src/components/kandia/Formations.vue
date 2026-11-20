@@ -109,7 +109,7 @@
 import { ArrowRight } from 'lucide-vue-next'
 
 // --- IMPORTS DES IMAGES DES PROJETS ---
-import projectImage from '@/assets/images/formationkandia.png'
+import projectImage from '@/assets/images/formation-campIA.png'
 
 // --- IMPORTS DES AVATARS DES MEMBRES ---
 import avatar1 from '@/assets/images/photo-1.jpg'

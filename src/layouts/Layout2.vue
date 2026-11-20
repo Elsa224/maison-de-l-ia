@@ -263,7 +263,7 @@ watch(isMobileMenuOpen, (open) => {
 
 // --- LIENS DE NAVIGATION DU LAYOUT 2 ---
 const navLinks = [
-  { name: 'Notre Kand’IA', href: '/kandia', active: true },
+  { name: 'Notre Camp’IA', href: '/kandia', active: true },
   { name: 'Projets', href: '/kandia-local/projets-kandia', active: false },
   { name: 'Formations', href: '/kandia-local/formations-kandia', active: false },
   { name: 'Events', href: '/kandia-local/evenements-kandia', active: false },
